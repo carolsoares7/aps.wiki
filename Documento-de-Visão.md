@@ -1,0 +1,10 @@
+# 1. Introdução
+## 1.1 Propósito
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de uma aplicação web para o gerenciamento da posse das chaves de uma escola.
+
+## 1.2 Escopo
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setores na escola.
+
+A direção busca uma solução em software para substituir uma forma manual de identificação da entrega e posse das chaves aos seus servidores.
+
+O software, a ser implementado, deve permitir identificar o servidor e/ou aluno de posse da chave assim como quando (data e hora) esta foi entregue e devolvida.

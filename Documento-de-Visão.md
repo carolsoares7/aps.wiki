@@ -18,3 +18,6 @@ Este documento descreve os detalhes sobre as características do software sobre 
 A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Por isso deve ocorrer um devido controle relacionado a posse e entrega de chaves de laboratórios, salas e etc.
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos usuários e coordenadores.
+
+## 2.2 Instrução do problema
+

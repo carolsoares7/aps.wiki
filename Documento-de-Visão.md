@@ -8,3 +8,9 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 A direção busca uma solução em software para substituir uma forma manual de identificação da entrega e posse das chaves aos seus servidores.
 
 O software, a ser implementado, deve permitir identificar o servidor e/ou aluno de posse da chave assim como quando (data e hora) esta foi entregue e devolvida.
+
+## 1.3 Visão Geral
+Este documento descreve os detalhes sobre as características do software sobre posse e entrega das chaves como uma forma mais tecnológica e eficaz.
+
+# 2. 
+

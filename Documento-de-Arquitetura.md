@@ -15,3 +15,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Professor|O Professor recebe a chave do coordenador e entrega ao usuário |
 |Usuário|O Usuário pesquisa a chave; transfere e cadastra a posse da chave |
 |Vigilante|O Vigilante notifica as entregas atrasadas e cadastra a posse da chave |
+
+# 3. Visão Lógica
+## 3.1 Classe

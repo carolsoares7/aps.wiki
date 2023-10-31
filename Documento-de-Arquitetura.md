@@ -3,5 +3,8 @@
 # 2.1 Atores de Casos de Uso
 
 |Ator|Descrição|
-|||
-
+|----|---------|
+|Coordenador||
+|Aluno||
+|Professor||
+|Servidor||

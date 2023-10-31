@@ -4,7 +4,7 @@
 
 |Ator|Descrição|
 |----|---------|
-|Coordenador||
-|Aluno||
-|Professor||
-|Servidor||
+|Coordenador|O Coordenador irá autorizar a chave |
+|Professor|O Professor recebe a chave do coordenador e entrega ao usuário |
+|Usuário|O Usuário pesquisa a chave; transfere e cadastra a posse da chave |
+|Vigilante|O Vigilante notifica as entregas atrasadas e cadastra a posse da chave |

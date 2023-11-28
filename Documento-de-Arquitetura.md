@@ -18,3 +18,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 3. Visão Lógica
 ## 3.1 Classe
+
+
+## 3.2 Colaboração entre classes
+- O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+
+![classeposse2](https://github.com/carolsoares7/aps/assets/144709511/e42e95dd-869a-4275-b2f8-06f5dc9b3e16)

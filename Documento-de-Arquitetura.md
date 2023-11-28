@@ -44,4 +44,4 @@ Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 -Verificar se o usuário tem autorização para receber a posse da chave.
 
--Footer
+

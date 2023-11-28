@@ -44,4 +44,12 @@ Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 -Verificar se o usuário tem autorização para receber a posse da chave.
 
+Responsabilidade: getCooordenador() - listar as chaves não devolvidas
+
+-verificar posses sem data de devolução.
+
+-listar os dados do usuário e da chave.
+
+Responsabilidade: retirar() -
+
 
